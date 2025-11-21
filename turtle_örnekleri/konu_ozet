@@ -1,0 +1,25 @@
+import turtle
+kalem = turtle.Turtle("turtle") #shape komutu ile de değiştirilebilir
+arka = kalem.screen
+arka.bgcolor('black')
+arka.bgpic("python_logo.gif")
+kalem.pensize(10) #kalemin kalınlığını belirler
+kalem.begin_fill()
+for _ in range(5):
+    kalem.color("DarkSlateGray1") #ilk renk kalemin ikinci renk kaplunbaganın olur. tek kalemin rengini degistirmek istersen pencolor yaz.
+    kalem.forward(100)
+    kalem.left(144)
+    kalem.color("DarkViolet")
+    kalem.forward(200)
+kalem.end_fill()
+turtle.done()
+
+#kalem.down() Kalemi aşağı indir.
+#kalem.up() kalemi yukarı çıkar çizmesin diye. 
+#kalem.goto(x,y) açılarında gitmek. 
+#kalem.dot() nokta koyar. 
+#kalem.speed(hız) kalemin hızını belirler. 
+#circle daire çizmeye yarıyor. 
+#bgpic gife çevirdiğin simgeyi arka pilanda yazman için kullanılır. buraya da eklemen gerek. 
+#circle(yarıçap, kaç açıya kadar çizsin, steps= kaç kenarlı çizsin)
+#kalem.begin_fill() içini boyamaya başlar kalem.end_fill() bitmesini saglar kalem.fillcolor() içinin rengini belirler.

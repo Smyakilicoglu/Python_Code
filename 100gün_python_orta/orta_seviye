@@ -1,0 +1,15 @@
+"""from turtle import Turtle, Screen
+kaplunbaga = Turtle()
+kaplunbaga.shape("turtle") #klavyedeki oku kaaplunbağaya çevirir.
+kaplunbaga.color("brown")
+kaplunbaga.forward(100) #100 adım ileri gidiyor.
+ekran = Screen() #ekranı getirirmek için. 
+ekran.canvheight #hızını yazar.
+ekran.exitonclick() #ekranı getirir."""
+
+import turtle
+t = turtle.Turtle()
+t.shape("turtle")
+t.color("CadetBlue1")
+t.forward(500)
+t.speed(200)

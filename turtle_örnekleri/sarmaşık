@@ -1,0 +1,50 @@
+import turtle
+t = turtle.Turtle("turtle")
+t.speed(200)
+t.pensize(2)
+"""
+t.penup()
+t.backward(100)
+t.right(90)
+t.forward(200)
+t.pendown()
+"""
+a = 0
+for _  in range(25):
+    t.screen.bgcolor("black")
+    def cicek(kenar_uzunlugu,ic_kenar,tur_sayisi,renk):
+        for i in range(6):
+            t.color(renk)
+            for i in range(ic_kenar):
+                t.forward(kenar_uzunlugu)
+                t.left(360/tur_sayisi)
+            t.left(360/ic_kenar)
+
+    cicek(10,6,9,"DeepPink4")
+    t.color("green")
+    t.penup()
+    t.forward(20)
+    t.left(90)
+    t.forward(20)
+    t.right(a)
+    t.forward(20)
+    t.pendown()
+    t.circle(100,30)
+    def yaprak():
+        t.left(60)
+        t.circle(50,60)
+        t.left(120)
+        t.circle(50,60)
+        t.left(150)
+        t.forward(50)
+        t.backward(50)
+        t.right(90)
+    yaprak()
+    t.circle(100,30)
+    t.left(45)
+    t.penup()
+    t.right(90)
+    t.pendown()
+    a = a + 3
+t.color("black")
+turtle.done()

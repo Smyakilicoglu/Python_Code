@@ -1,0 +1,9 @@
+a = 0
+class quiz():
+    def __init__(self,quiz,):
+        pass
+    def quiz_sonucu(self, quiz):
+        self.question_data[a] = question_data[a]
+        a += 1
+
+quiz(question_data[a])

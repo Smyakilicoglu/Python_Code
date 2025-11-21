@@ -1,0 +1,25 @@
+"""
+Çoklu yazmaktansa tek satırda classı çağırıp yazdırma __init__ ve self içinde çağırabiliriz. selfde çagırıp eşitlediğimizde ve
+yazdırdığımızda ek satırda istediğimiz kadar kişi yazabiliriz."""
+class kisi:
+    def __init__(self, kisi_adi, kisi_id):
+        self.kisi_adi = kisi_adi
+        self.kisi_id = kisi_id
+        print(f"Kişi ID: {kisi_id}, Kişi ADI: {kisi_adi}")
+        self.takipci = 0
+        self.takip_edilen = 0 #Burdaki değeri alt taraftaki fonksiyomla değistiriyoruz. 
+
+    def takip(self, kisi):
+        kisi.takipci += 1
+        self.takip_edilen += 1
+        print(f"Takip ettigi: {kisi1.takipci} Takip edilen: {kisi1.takip_edilen}")
+        print(f"Takip ettigi: {kisi2.takipci} Takip edilen: {kisi2.takip_edilen}")
+
+kisi1 = kisi("Sümeyra", "001")
+kisi2 = kisi("Alperen", "002")
+kisi1.takip(kisi2) #kişi1 in takibe aldığı kişi2 
+#kisi2.takip(kisi1) #kişi2 in takibe aldığı kişi1
+#print(kisi1.takipci)
+#print(kisi2.takipci)
+#print(kisi1.takip_edilen)
+#print(kisi2.takip_edilen)
